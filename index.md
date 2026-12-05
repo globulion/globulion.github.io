@@ -12,7 +12,8 @@ layout: home
 
 <img width="120" src="/assets/photo_lindau.png" alt="Welcome!" align="left" hspace="9" vspace="10"> 
 <p align="justify">
-My research interests focus on the large-scale Quantum Chemistry &mdash; investigating
+My independent
+research interests focus on the large-scale Quantum Chemistry &mdash; investigating
 complex condensed-phase systems from the perspective of Quantum Mechanics. 
 
 
