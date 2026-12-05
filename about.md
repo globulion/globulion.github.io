@@ -10,8 +10,10 @@ accuracy. The focus is in particular on solvation phenomena
 and spectroscopy of condensed phase systems, including
 functional molecular materials.
 Our long standing goal is formulation of fragmentation
-method that goes beyond standard classical *ab initio* force fields
+method that goes beyond standard classical <em>ab initio</em> force fields
 and is applicable to a wide range of problems in material and medicinal chemistry.
+Key element in this strategy is <em>encapsulations</em> formalizing fragmentation
+approaches and multi-scale modeling into a geometric framework.
 
 --------
 
