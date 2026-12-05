@@ -15,7 +15,7 @@ layout: home
 My independent
 research interests focus on the large-scale Quantum Chemistry &mdash; investigating
 complex condensed-phase systems from the perspective of Quantum Mechanics. 
-The key ingredient I have been developing since my PhD years is *encapsulations*,
+The key ingredient I have been developing since my PhD years is <em>encapsulations</em>,
 which generalize and organize existing fragmentation methods into a rigorous family of structure-preserving
 and
 scale-bridging frameworks.
@@ -180,10 +180,10 @@ img {vertical-align: middle;}
      from first-principles.
      The simulation is based solely on experimental structure of PBI-3,
      with
-     no fitting parameters or *ad hoc* assumptions. Thermal, compositional,
+     no fitting parameters or <em>ad hoc</em> assumptions. Thermal, compositional,
      structural and quantum disorders are all treated at the same footing.
      Our method allows capturing a highly complex and nontrivial mesoscopic system
-     *as a whole* at a quantum level and study its properties in space and time.
+     <em>as a whole</em> at a quantum level and study its properties in space and time.
      </div>
 
   </div>
