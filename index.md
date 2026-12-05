@@ -115,7 +115,7 @@ img {vertical-align: middle;}
 
 /* === Uniform slide layout === */
 .mySlides {
-  height: 670px;            /* uniform slide height */
+  height: 680px;            /* uniform slide height */
   position: relative;
 }
 
