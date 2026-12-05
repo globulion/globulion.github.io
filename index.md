@@ -157,21 +157,24 @@ img {vertical-align: middle;}
 <div class="slideshow-container">
 
 <div class="mySlides fade">
-  <div class="numbertext">1 / 9</div>
+  <div class="numbertext">1 / 10</div>
   <div class="slide-inner">
 
-     <img width="600" src="/assets/EC_SB_BU_2026_1.png" alt="EC BU 1" >
+     <img width="600" src="/assets/EC_SB_BU_2026_2.jpg" alt="EC BU 1" >
      <div class="slide-caption">
      <cite>
-     <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.48550/arXiv.2611.01349">Scale-Bridging Collective Modes and Excited States</a>
+     <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.48550/arXiv.2612.04767">Scale-Bridging Quantum Non-Adiabatic Simulation of Exciton Transport in a 1D Material </a>
      </cite>
-     Electronic structure of extended systems such as organic semiconducting crystals
-     is sensitive to collective deformations of the lattice. Our scale-bridging 
-     construction is able to accurately reconstruct the low frequency vibrational
-     modes as well as phonon bands in the quaterthiophene crystal with computational
-     cost several orders of magnitude smaller than the full QM calculation. 
-     It paves the way for ultra-efficient multiscale electronic structure and dynamics
-     of extended systems.
+     Scale-bridging encapsulations reveal the intricate details of exciton transport
+     in perylene bis-imide (PBI) tripple helix nanofibers (PBI-3) with unprecendented
+     atomistic detail. High-frequency local vibrations, low-frequency collective (quasi-acoustic) deformations
+     as well as delocalized excitons are evolving in real time in fully quantum, non-adiabatic fashion.
+     The simulation is based solely on experimentally resolved atomistic structure of PBI-3
+     with the encapsulations being derived fully from first principles:
+     no fitting parameters, no *ad hoc* assumptions. The thermal, compositional,
+     structural and quantum disorders are all treated at the same footing.
+     Our method allows capturing a highly complex and nontrivial mesoscopic system
+     as a whole at a quantum level and study its properties in space and time.
      </div>
 
   </div>
@@ -180,7 +183,37 @@ img {vertical-align: middle;}
 
 
 <div class="mySlides fade">
-  <div class="numbertext">2 / 9</div>
+  <div class="numbertext">2 / 10</div>
+  <div class="slide-inner">
+
+     <img width="600" src="/assets/EC_SB_BU_2026_1.png" alt="EC BU 1" >
+     <div class="slide-caption">
+     <cite>
+     <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.48550/arXiv.2611.01349">Encapsulations: New Method for Scale-Bridging Simulations through Rigorously Exploiting Geometry of Scale Transitions</a>
+     </cite>
+     Electronic structure of extended systems such as organic semiconducting crystals
+     is sensitive to collective deformations of the lattice. Our group developed
+     encapsulations: a rigorous theoretical framework rooted in differential geometry
+     to reduce prohibitively costly mathematical models to tractable surrogates 
+     at lower number of dimensions by coupling discrete and continious fibration structures
+     that have non-trivial geometrical hierarchy.
+     As a first application, our scale-bridging 
+     construction is able to accurately reconstruct the low frequency vibrational
+     modes as well as phonon bands in the quaterthiophene crystal with computational
+     cost several orders of magnitude smaller than the full QM calculation. 
+      Moreover, they are bridged across finer scales up to Hilbert space, linking them
+     with excited states.
+     It paves the way for ultra-efficient multiscale electronic structure and dynamics
+     of extended functional systems.
+     </div>
+
+  </div>
+</div>
+
+
+
+<div class="mySlides fade">
+  <div class="numbertext">3 / 10</div>
   <div class="slide-inner">
 
      <img width="600" src="/assets/2RDM_iBT_TFD_2025.png" alt="iBT TFD RDMs" >
@@ -206,7 +239,7 @@ img {vertical-align: middle;}
 
 
 <div class="mySlides fade">
-  <div class="numbertext">3 / 9</div>
+  <div class="numbertext">4 / 10</div>
 
      <div class="slide-inner">
      <img width="600" src="/assets/BioSolEFP.png" alt="Bio-SolEFP" >
@@ -224,7 +257,7 @@ img {vertical-align: middle;}
 </div>
 
 <div class="mySlides fade">
-  <div class="numbertext">4 / 9</div>
+  <div class="numbertext">5 / 10</div>
 
      <div class="slide-inner">
      <img width="600" src="/assets/JCC_2021.jpg" alt="JCC Cover 2021" >
@@ -241,7 +274,7 @@ img {vertical-align: middle;}
 </div>
 
 <div class="mySlides fade">
-  <div class="numbertext">5 / 9</div>
+  <div class="numbertext">6 / 10</div>
      <div class="slide-inner">
      <img width="600" src="/assets/Example_1_EET.png" alt="EOPs for EET" >
      <div class="slide-caption">
@@ -258,7 +291,7 @@ img {vertical-align: middle;}
 </div>
 
 <div class="mySlides fade">
-  <div class="numbertext">6 / 9</div>
+  <div class="numbertext">7 / 10</div>
      <div class="slide-inner">
      <img width="600" src="/assets/Calmodulin_SolEFP_2018.jpeg" alt="Bio-SolEFP calmodulin" >
      <div class="slide-caption">
@@ -276,7 +309,7 @@ img {vertical-align: middle;}
 </div>
 
 <div class="mySlides fade">
-  <div class="numbertext">7 / 9</div>
+  <div class="numbertext">8 / 10</div>
      <div class="slide-inner">
      <img width="600" src="/assets/DMST_2018.png" alt="DMST" >
      <div class="slide-caption">
@@ -299,7 +332,7 @@ img {vertical-align: middle;}
 
 
 <div class="mySlides fade">
-  <div class="numbertext">8 / 9</div>
+  <div class="numbertext">9 / 10</div>
      <div class="slide-inner">
      <img width="600" src="/assets/Example_2_CT.png" alt="EOPs for EET" >
      <div class="slide-caption">
@@ -314,7 +347,7 @@ img {vertical-align: middle;}
 </div>
 
 <div class="mySlides fade">
-  <div class="numbertext">9 / 9</div>
+  <div class="numbertext">10 / 10</div>
      <div class="slide-inner">
      <img width="600" src="/assets/Workshop.png" alt="Quantum Chemistry Workshop" >
      <div class="slide-caption">
@@ -346,6 +379,7 @@ img {vertical-align: middle;}
   <span class="dot" onclick="currentSlide(7)"></span>
   <span class="dot" onclick="currentSlide(8)"></span>
   <span class="dot" onclick="currentSlide(9)"></span>
+  <span class="dot" onclick="currentSlide(10)"></span>
 </div>
 
 <script>
