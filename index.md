@@ -114,7 +114,7 @@ img {vertical-align: middle;}
 
 /* === Uniform slide layout === */
 .mySlides {
-  height: 620px;            /* uniform slide height */
+  height: 650px;            /* uniform slide height */
   position: relative;
 }
 
@@ -200,14 +200,13 @@ img {vertical-align: middle;}
      is sensitive to collective deformations of the lattice. Our group developed
      encapsulations: a rigorous theoretical framework rooted in differential geometry
      to reduce prohibitively costly mathematical models to tractable surrogates 
-     at lower number of dimensions by coupling discrete and continious fibration structures
+     at lower number of dimensions, by coupling discrete and continious fibration structures
      that have non-trivial geometrical hierarchy.
-     As a first application, our scale-bridging 
-     construction is able to accurately reconstruct the low frequency vibrational
+     As a first application, encapsulations accurately reconstruct the low frequency vibrational
      modes as well as phonon bands in the quaterthiophene crystal with computational
      cost several orders of magnitude smaller than the full QM calculation. 
-      Moreover, they are bridged across finer scales up to Hilbert space, linking them
-     with excited states.
+     More importantly, the bridge across finer scales up to Hilbert space is established, linking vibrations
+     to excited states.
      It paves the way for ultra-efficient multiscale electronic structure and dynamics
      of extended functional systems.
      </div>
