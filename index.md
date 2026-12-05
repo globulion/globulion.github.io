@@ -14,9 +14,13 @@ layout: home
 <p align="justify">
 My research interests focus on the large-scale Quantum Chemistry &mdash; investigating
 complex condensed-phase systems from the perspective of Quantum Mechanics. 
+
+
+<!--
 I am currently a research associate in Goethe University Frankfurt, in the 
 <cite>
 <a target="_blank" rel="noopener noreferrer" href="https://www.theochem.uni-frankfurt.de/teaching.php">Theoretical Chemistry of Complex Systems group</a></cite>.
+-->
 </p>
 
 Read recent
@@ -167,7 +171,7 @@ img {vertical-align: middle;}
      </cite>
      Encapsulations reveal intricate details of exciton transport
      in perylene bis-imide (PBI) tripple helix nanofibers (PBI-3) with unprecendented
-     atomistic detail. High-frequency local vibrations, low-frequency quasi-acoustic deformations,
+     atomistic detail. Local vibrations, quasi-acoustic deformations,
      as well as delocalized excitons are evolving in real time in fully quantum, non-adiabatic fashion
      from first-principles.
      The simulation is based solely on experimental structure of PBI-3,
