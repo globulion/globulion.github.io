@@ -15,7 +15,10 @@ layout: home
 My independent
 research interests focus on the large-scale Quantum Chemistry &mdash; investigating
 complex condensed-phase systems from the perspective of Quantum Mechanics. 
-
+The key ingredient I have been developing since my PhD years is *encapsulations*,
+which generalize and organize existing fragmentation methods into a rigorous family of structure-preserving
+and
+scale-bridging frameworks.
 
 <!--
 I am currently a research associate in Goethe University Frankfurt, in the 
