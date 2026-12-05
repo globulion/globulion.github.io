@@ -160,7 +160,7 @@ img {vertical-align: middle;}
   <div class="numbertext">1 / 10</div>
   <div class="slide-inner">
 
-     <img width="600" src="/assets/EC_SB_BU_2026_2.jpg" alt="EC BU 1" >
+     <img width="600" src="/assets/EC_SB_BU_2026_2.png" alt="EC BU 1" >
      <div class="slide-caption">
      <cite>
      <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.48550/arXiv.2612.04767">Scale-Bridging Quantum Non-Adiabatic Simulation of Exciton Transport in a 1D Material </a>
