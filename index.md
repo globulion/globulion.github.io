@@ -165,16 +165,17 @@ img {vertical-align: middle;}
      <cite>
      <a target="_blank" rel="noopener noreferrer" href="https://doi.org/10.48550/arXiv.2612.04767">Scale-Bridging Quantum Non-Adiabatic Simulation of Exciton Transport in a 1D Material </a>
      </cite>
-     Scale-bridging encapsulations reveal the intricate details of exciton transport
+     Encapsulations reveal intricate details of exciton transport
      in perylene bis-imide (PBI) tripple helix nanofibers (PBI-3) with unprecendented
-     atomistic detail. High-frequency local vibrations, low-frequency collective (quasi-acoustic) deformations
-     as well as delocalized excitons are evolving in real time in fully quantum, non-adiabatic fashion.
-     The simulation is based solely on experimentally resolved atomistic structure of PBI-3
-     with the encapsulations being derived fully from first principles:
-     no fitting parameters, no *ad hoc* assumptions. The thermal, compositional,
+     atomistic detail. High-frequency local vibrations, low-frequency quasi-acoustic deformations,
+     as well as delocalized excitons are evolving in real time in fully quantum, non-adiabatic fashion
+     from first-principles.
+     The simulation is based solely on experimental structure of PBI-3,
+     with
+     no fitting parameters or *ad hoc* assumptions. Thermal, compositional,
      structural and quantum disorders are all treated at the same footing.
      Our method allows capturing a highly complex and nontrivial mesoscopic system
-     as a whole at a quantum level and study its properties in space and time.
+     *as a whole* at a quantum level and study its properties in space and time.
      </div>
 
   </div>
